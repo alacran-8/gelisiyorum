@@ -2,8 +2,6 @@
 
 <img src="store/feature-graphic.png" alt="Gelişiyorum" width="720">
 
-<h3>Her gün bir adım ileri.</h3>
-
 Günlük rutinini hatırlatan, ilerlemeni gösteren, tamamen çevrimdışı çalışan Android uygulaması.
 
 <p>
