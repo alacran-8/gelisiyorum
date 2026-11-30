@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#111214</color>
+    <color name="splash_background">#111214</color>
+    <color name="widget_surface">#F5F6F8</color>
+    <color name="widget_on_surface">#141619</color>
+    <color name="widget_primary">#057A55</color>
+    <color name="widget_on_primary">#FFFFFF</color>
+    <color name="widget_track">#E5E7EB</color>
+    <color name="widget_card_bg">#FFFFFF</color>
+    <color name="widget_on_card">#141619</color>
+</resources>

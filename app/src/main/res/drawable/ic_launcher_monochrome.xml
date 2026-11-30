@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Android 13+ temalı ikon için tek renk katman (ic_logo ile uyumlu) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35.5,62.5 L39,62.5 A3,3 0 0,1 42,65.5 L42,75 A3,3 0 0,1 39,78 L35.5,78 A3,3 0 0,1 32.5,75 L32.5,65.5 A3,3 0 0,1 35.5,62.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,52.5 L53.5,52.5 A3,3 0 0,1 56.5,55.5 L56.5,75 A3,3 0 0,1 53.5,78 L50,78 A3,3 0 0,1 47,75 L47,55.5 A3,3 0 0,1 50,52.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64.5,42.5 L68,42.5 A3,3 0 0,1 71,45.5 L71,75 A3,3 0 0,1 68,78 L64.5,78 A3,3 0 0,1 61.5,75 L61.5,45.5 A3,3 0 0,1 64.5,42.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66.2,40.3 C65.8,34.1 69.6,30.0 75.5,29.5 C75.5,35.7 71.8,40.3 66.2,40.3 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64.8,40.3 C60.5,39.7 57.6,36.7 58.1,32.7 C62.0,32.7 65.1,35.9 64.8,40.3 Z" />
+</vector>

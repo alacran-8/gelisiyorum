@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#111214</color>
+    <color name="widget_surface">#111214</color>
+    <color name="widget_on_surface">#ECEDEF</color>
+    <color name="widget_primary">#6EE7B7</color>
+    <color name="widget_on_primary">#062E22</color>
+    <color name="widget_track">#2C2E32</color>
+    <color name="widget_card_bg">#1B1D20</color>
+    <color name="widget_on_card">#ECEDEF</color>
+</resources>

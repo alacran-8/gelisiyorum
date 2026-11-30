@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gelişiyorum</string>
+    <string name="widget_today_label">Gelişiyorum · Bugün</string>
+    <string name="widget_today_description">Bugünkü ilerlemeni, sıradaki görevini gör ve tek dokunuşla tamamla.</string>
+    <string name="widget_list_label">Gelişiyorum · Günün listesi</string>
+    <string name="widget_list_description">Bugünkü tüm görevlerini saat sırasıyla gör ve ana ekrandan işaretle.</string>
+    <string name="tile_next_task_label">Sıradaki görev</string>
+    <string name="tile_next_task_description">Gelişiyorum uygulamasında sıradaki görevini gör ve tek dokunuşla tamamla.</string>
+</resources>
