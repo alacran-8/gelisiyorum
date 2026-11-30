@@ -11,7 +11,7 @@ Günlük rutinini hatırlatan, ilerlemeni gösteren, tamamen çevrimdışı çal
   <img src="https://img.shields.io/badge/Kotlin-2.1-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.3.0-6EE7B7?style=flat-square" alt="Sürüm 1.3.0">
-  <img src="https://img.shields.io/badge/internet-gerekmez-111214?style=flat-square" alt="İnternet gerekmez">
+  <img src="https://img.shields.io/badge/%C3%A7evrimd%C4%B1%C5%9F%C4%B1-%C3%A7al%C4%B1%C5%9F%C4%B1r-2C2E32?style=flat-square" alt="Çevrimdışı çalışır">
 </p>
 
 </div>
@@ -37,7 +37,7 @@ Günlük rutinini hatırlatan, ilerlemeni gösteren, tamamen çevrimdışı çal
 
 ## Özellikler
 
-| | |
+| Özellik | Açıklama |
 |---|---|
 | **Kişisel kurulum** | Kalkış, yatış ve çalışma saatlerine göre günün rutini otomatik oluşur. |
 | **7 kategori + kendi görevin** | Beslenme, rutin hareket, spor, iş (çalışma saati girişi), özel aktivite, kişisel gelişim, kişisel bakım. 24 ikon ve 8 renkle kendi görevlerini ekle. |
@@ -59,11 +59,11 @@ Günlük rutinini hatırlatan, ilerlemeni gösteren, tamamen çevrimdışı çal
 
 ```
 app/src/main/java/com/gunlukgelisim/app/
-├── data/        Room varlıkları, DAO'lar, depo, ayarlar, rutin üretici
-├── notify/      Alarm kurulumu, bildirimler, bildirim eylemleri
-├── ui/          today · routine · stats · settings · onboarding · splash · theme
-├── widget/      Glance ana ekran widget'ları
-└── tile/        Hızlı Ayarlar kutucuğu
+├── data/     Veritabanı, ayarlar, rutin üretici
+├── notify/   Alarmlar ve bildirimler
+├── ui/       Ekranlar ve tema
+├── widget/   Ana ekran widget'ları
+└── tile/     Hızlı Ayarlar kutucuğu
 ```
 
 ## Derleme
@@ -71,10 +71,9 @@ app/src/main/java/com/gunlukgelisim/app/
 Gereksinimler: JDK 17, Android SDK (platform 36).
 
 ```powershell
-.\gradlew.bat assembleDebug               # Test APK'sı
-.\gradlew.bat testDebugUnitTest           # Birim ve ekran görüntüsü testleri
-.\gradlew.bat lintDebug                   # Lint
-.\gradlew.bat :app:recordPaparazziDebug   # Ekran görüntülerini yeniden kaydet
+.\gradlew.bat assembleDebug       # APK
+.\gradlew.bat testDebugUnitTest   # Testler
+.\gradlew.bat lintDebug           # Lint
 ```
 
 > **Windows notu:** Proje yolunda Türkçe karakter varsa Gradle hata verebilir. Klasörü bir sürücü harfine bağlayıp oradan derleyin: `subst G: "<proje yolu>"`, ardından `G:\` içinde komutları çalıştırın.
