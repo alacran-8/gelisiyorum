@@ -576,6 +576,19 @@ internal fun SettingsContent(
                             }
                             .padding(horizontal = 16.dp, vertical = 6.dp)
                     )
+                    Text(
+                        text = "Geliştirici: Dılşad Şeker",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .clickable {
+                                runCatching { uriHandler.openUri("https://alacran.vercel.app") }.onFailure {
+                                    Toast.makeText(context, "Bağlantı açılamadı", Toast.LENGTH_SHORT).show()
+                                }
+                            }
+                            .padding(horizontal = 16.dp, vertical = 14.dp)
+                    )
                 }
             }
 
