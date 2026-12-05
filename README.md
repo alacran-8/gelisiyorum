@@ -15,6 +15,7 @@ Günlük rutinini hatırlatan, ilerlemeni gösteren, tamamen çevrimdışı çal
 </div>
 
 <p align="center"><a href="../../releases/latest"><b>Son sürümü indir (APK)</b></a></p>
+<p align="center">Geliştirici: <a href="https://alacran.vercel.app">Dılşad Şeker</a></p>
 
 ---
 
